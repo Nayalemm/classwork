@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+    background-color: rgba(102, 106, 102, 0.67);
+    color: rgb(255, 255, 255);
+}
+button {
+    border-radius: 40px;
+}
+.hdr {
+    background-color: rgba(102, 106, 102, 0.84);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 40% 10% 80% 30%;
+}
+.nv {
+    background-color: #e0e0e0;
+    padding: 10px;
+    border-radius: 10% 70% 20% 50%;
+}
+.nv a {
+    color: #004aad;
+    margin: 0 15px;
+    text-decoration: none;
+    padding: 120px;
+}
+.nv a:focus {
+    outline: 2px solid #ff6200;
+}
+.mn {
+    padding: 20px;
+}
+.sct {
+    margin-bottom: 30px;
+}
+.art {
+    border-radius: 70px;
+    background-color: #666a66;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+.fig {
+    text-align: center;
+}
+.img, .vid, .aud {
+    width: 100%;
+    max-width: 600px;
+}
+.btn {
+    background-color: #1aff00;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn:focus {
+    outline: 2px solid #ff6200;
+}
+.err {
+    color: #d32f2f;
+    font-size: 14px;
+}
+.ftr {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+input, textarea, button {
+    font-size: 16px;
+}
+a, button, input, textarea {
+    transition: outline 0.2s;
+}
